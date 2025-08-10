@@ -1,0 +1,9 @@
+.next
+node_modules
+dist
+out
+coverage
+public/**/*.js
+src/generated/**
+prisma/generated/**
+**/*.min.js
